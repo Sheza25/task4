@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To do List</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="box">
+  <h1>Which game you want to play?</h1>
+<div class="value">
+  <label for="cricket" class="sports"><input type="radio" id="cricket" value="Cricket" name="sport"  onclick="showGame(this.value)">Cricket</label><br>
+ <label for="Tennis" class="sports"><input type="radio" id="Tennis" value="Tennis" name="sport"  onclick="showGame(this.value)">Tennis</label> <br>
+ <label for="Badminton"
+  class="sports"><input type="radio" id="Badminton" name="sport" value="Badminton"  onclick="showGame(this.value)">Badminton</label> <br>
+ <label for="Table Tennis"
+  class="sports"><input type="radio" id="Table Tennis" name="sport"  value="Table Tennis" onclick="showGame(this.value)">Table Tennis</label> <br>
+ <label for="Ludo" class="sports"><input type="radio" id="Ludo" name="sport" value="Ludo"  onclick="showGame(this.value)">Ludo</label> <br>
+ <label for="Carrom" class="sports"> <input type="radio" id="Carrom" name="sport" value="Carrom"  onclick="showGame(this.value)">Carrom</label><br>
+ <label for="Chess" class="sports"><input type="radio" id="Chess" name="sport" value="Chess"  onclick="showGame(this.value)">Chess</label> <br>
+ <label for="Hide and seek" class="sports"><input type="radio" id="Hide and seek" value="Hide and Seek" name="sport"  onclick="showGame(this.value)">Hide and seek</label> <br></div>
+ <div id="game"></div>
+ </div>
+</div>
+  <script src="script.js"></script>
+</body>
+
+</html>

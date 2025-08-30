@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background:linear-gradient(pink,rgb(109, 109, 241));
+}
+.box{
+  background-color: aliceblue;
+  padding: 70px;
+ width: 40%;
+
+  border-radius: 10px;
+  font-size: 20px;
+ box-shadow: 15px 15px 15px black;
+}
+.value{
+  display: flex;
+   flex-wrap: wrap;
+}
+h1{
+
+  top: 0px;
+  padding: 40px;
+  font-weight: bolder;
+}
+
+#game{
+  padding: 30px;
+  font-weight: bold;
+  text-align: center;
+  font-size: larger;
+}
+.sports{
+  font-size: 20px;
+  padding: 15px;
+  cursor: pointer;
+  line-height: 30px;
+  font-weight: 500;
+
+
+}
